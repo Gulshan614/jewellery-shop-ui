@@ -1,0 +1,33 @@
+# Code owners: GitHub requests a review from these people when files they own change.
+# Later rules override earlier ones, so a module folder is owned ONLY by its module owner.
+# Gulshan (team lead) is the default owner and still approves and merges every PR (branch
+# protection on main: 1 approving review + the "UI check" workflow passing). See docs/CONTRIBUTING.md.
+#
+# All usernames below were checked on GitHub (2026-12-30). A rule only works for people
+# who have write access to the repo (Settings → Collaborators).
+
+# Default owner: team lead (core, app, config, docs, CI and anything not listed below)
+*                                   @Gulshan614
+
+/src/core/                          @Gulshan614
+/src/app/                           @Gulshan614
+/docs/                              @Gulshan614
+/.github/                           @Gulshan614
+/src/modules/registry.ts            @Gulshan614
+/package.json                       @Gulshan614
+/package-lock.json                  @Gulshan614
+
+# Module folders: the module owner reviews their own area
+/src/modules/orders/                @Gulshan614
+/src/modules/auth/                  @Chinmayee1024
+/src/modules/staff/                 @Chinmayee1024
+/src/modules/audit/                 @Chinmayee1024
+/src/modules/metal-rates/           @Ayush-jsg
+/src/modules/reports/               @Ayush-jsg
+/src/modules/products/              @satyamsingh1401
+/src/modules/customers/             @KARUPPAIYA77
+/src/modules/inventory/             @rohit-9798
+/src/modules/billing/               @pavinChengappa
+/src/modules/payments/              @Rajan-roy
+/src/modules/dashboard/             @priyankamaharanaa
+/src/modules/notifications/         @priyankamaharanaa
